@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>The Spice Crown | Checkout</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<header class="navbar">
+
+<div class="logo">
+The Spice Crown
+</div>
+
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="cart.html">Cart 🛒</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+
+</nav>
+
+</header>
+
+
+
+
+
+<section class="menu-banner">
+
+<h1>
+Complete Your Order
+</h1>
+
+</section>
+
+
+
+
+
+<section class="checkout-section">
+
+
+<div class="checkout-box">
+
+
+<h2>
+Customer Details
+</h2>
+
+
+
+<form id="checkoutForm">
+
+
+<input 
+type="text"
+id="customerName"
+placeholder="Full Name"
+required>
+
+
+
+
+<input 
+type="tel"
+id="phone"
+placeholder="Phone Number"
+required>
+
+
+
+
+<textarea 
+id="address"
+placeholder="Complete Address"
+required></textarea>
+
+
+
+
+<input 
+type="text"
+id="city"
+placeholder="City"
+required>
+
+
+
+
+
+<h3>
+Select Payment Method
+</h3>
+
+
+
+<label>
+
+<input 
+type="radio"
+name="payment"
+value="Cash On Delivery"
+checked>
+
+💵 Cash On Delivery
+
+</label>
+
+
+
+
+<br>
+
+
+
+
+<label>
+
+<input 
+type="radio"
+name="payment"
+value="Online Payment">
+
+💳 Online Payment
+
+</label>
+
+
+
+
+
+<h2>
+Total Amount:
+Rs <span id="checkoutTotal">
+0
+</span>
+</h2>
+
+
+
+
+
+<button type="submit">
+Place Order
+</button>
+
+
+
+</form>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<script src="checkout.js"></script>
+
+
+</body>
+
+</html>

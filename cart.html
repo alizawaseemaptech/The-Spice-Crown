@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>The Spice Crown - Your Cart</title>
+
+<link rel="stylesheet" href="cart.css">
+
+</head>
+
+<body>
+
+<div class="back-btn">
+    <a href="index.html">← Back to Home</a>
+</div>
+
+<h1>Your Cart 🛒</h1>
+
+<div id="cartItems">
+
+</div>
+
+<h2 id="total">
+Total: Rs 0
+</h2>
+
+<div class="customer-box">
+
+<h2>Customer Details</h2>
+
+<input
+type="text"
+id="name"
+placeholder="Your Name"
+>
+
+<input
+type="text"
+id="phone"
+placeholder="Phone Number"
+>
+
+<textarea
+id="address"
+placeholder="Delivery Address">
+</textarea>
+
+<button onclick="placeOrder()">
+Place Order
+</button>
+
+</div>
+
+<script src="cart.js"></script>
+
+<script>
+
+displayCart();
+
+</script>
+
+</body>
+
+</html>

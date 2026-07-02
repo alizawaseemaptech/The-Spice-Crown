@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>The Spice Crown | Admin</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<header class="navbar">
+
+<div class="logo">
+The Spice Crown
+</div>
+
+
+<nav>
+
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="cart.html">Cart 🛒</a>
+<a href="admin.html">Admin</a>
+
+</nav>
+
+</header>
+
+
+
+<section class="menu-banner">
+
+<h1>
+Admin Dashboard
+</h1>
+
+</section>
+
+
+
+<section class="featured">
+
+
+<div class="section-title">
+<h2>Add New Product</h2>
+</div>
+
+
+
+<div class="admin-form">
+
+
+<input type="text" id="productName" placeholder="Product Name">
+
+
+<input type="number" id="productPrice" placeholder="Price">
+
+
+<input type="text" id="productImage" placeholder="Image URL">
+
+
+<button onclick="addProduct()">
+Add Product
+</button>
+
+
+</div>
+
+
+
+<h2>Products</h2>
+
+
+<div id="admin-products"></div>
+
+
+
+</section>
+
+
+
+<script src="admin.js"></script>
+
+
+</body>
+
+</html>

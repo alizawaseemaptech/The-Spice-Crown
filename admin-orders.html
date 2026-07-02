@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Orders</title>
+</head>
+
+<body>
+
+<h1>All Customer Orders</h1>
+
+<div id="orders"></div>
+
+
+<script>
+
+let order = JSON.parse(localStorage.getItem("order"));
+
+
+let box = document.getElementById("orders");
+
+
+if(order){
+
+box.innerHTML = `
+
+<h3>Customer Name: ${order.customer}</h3>
+
+<p>Phone: ${order.phone}</p>
+
+<p>Address: ${order.address}</p>
+
+
+<h3>Items:</h3>
+
+${order.items.map(item => 
+`
+<p>${item.name} - Rs ${item.price}</p>
+`
+).join("")}
+
+
+<hr>
+
+`;
+
+}
+else{
+
+box.innerHTML="<h2>No Orders Found</h2>";
+
+}
+
+
+</script>
+
+
+</body>
+</html>
